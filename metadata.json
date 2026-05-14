@@ -1,0 +1,6 @@
+{
+  "name": "우리반 챌린지",
+  "description": "우리 반 친구들과 함께하는 실시간 미션 챌린지 및 랭킹 시스템",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

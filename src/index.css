@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-title: "Black Han Sans", system-ui, sans-serif;
+  --font-sans: "Nanum Square Round", system-ui, sans-serif;
+}
+
+:root {
+  --color-indigo-600: #4f46e5;
+  --color-indigo-500: #6366f1;
+}
+
+body {
+  @apply font-sans bg-gray-50 text-gray-900 overflow-x-hidden;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer utilities {
+  .animate-bounce-short {
+    animation: bounce 1s ease-in-out 1;
+  }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
